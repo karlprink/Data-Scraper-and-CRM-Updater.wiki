@@ -1,4 +1,4 @@
-| ID | User Story - regarding auto-fill|
+| ID | User Stories - regarding auto-fill|
 | :--- | :--- |
 | 1 | As a collaboration manager, I want a clear button to start the autofill process from a company page, so that I can easily begin importing data. |
 | 2 | As a collaboration manager, when adding a new company to the crm I want to submit a company's Business Registry Code, so that I can have all of its details filled in automatically. |
@@ -16,7 +16,7 @@
 
 
 
-| ID | User Story - regarding data renewal by scraping|
+| ID | User Stories - regarding data renewal by scraping|
 | :--- | :--- |
 | 14 | As a collaboration manager, I want to initiate a data update for all companies at once, so that I can start the process of refreshing my entire CRM with a single action. |
 | 15 | As a collaboration manager, I want the system to gather information from multiple sources like the Business Register and Teatmik.ee, so that the updated company profiles are as complete and comprehensive as possible. |
