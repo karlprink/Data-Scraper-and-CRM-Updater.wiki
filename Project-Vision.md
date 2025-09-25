@@ -18,10 +18,14 @@ End-users: Industry Collaboration team members at the University of Tartu Instit
 Customers: Organizations and teams that rely on maintaining large company databases for research, business development, and partnerships.
 
 ## Moore 
-FOR collaboration managers
-WHO need to efficiently maintain accurate and up-to-date partner company information in their CRM
-THE Data-Scraper and CRM Updater
-IS A Notion-integrated data plugin
-THAT automatically gathers, validates, and updates company information from trusted sources, reducing manual effort
-UNLIKE manual data entry or generic CRM systems that require constant upkeep
-OUR PRODUCT provides seamless Notion integration with automated updates and a built-in validation step, ensuring data quality.
+
+
+| Role              | Description                                                               |
+|-------------------------------|---------------------------------------------------------------------------|
+| **FOR**                      | collaboration managers                                                    |
+| **WHO**                      | need to efficiently maintain accurate and up-to-date partner company information in their CRM |
+| **THE**                      | Data-Scraper and CRM Updater                                              |
+| **IS A**                     | Notion-integrated data plugin                                             |
+| **THAT**                     | automatically gathers, validates, and updates company information from trusted sources, reducing manual effort |
+| **UNLIKE**                   | manual data entry or generic CRM systems that require constant upkeep     |
+| **OUR PRODUCT**              | provides seamless Notion integration with automated updates and a built-in validation step, ensuring data quality |
