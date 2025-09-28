@@ -6,11 +6,11 @@
 ## FUNCTIONAL REQUIREMENTS - HIGH LEVEL - USER STORIES
 - [User Stories](Requirements)
 
-## USE CASES
-- [Use Cases](Use-Cases)
-
 ## NON-FUNCTIONAL REQUIREMENTS
 - [Non-Functional Requirements](Non-Functional-Requirements)
+
+## USE CASES
+- [Use Cases](Use-Cases)
 
 ## PROJECT PLAN
 - [Project Plan](Project-Plan)
