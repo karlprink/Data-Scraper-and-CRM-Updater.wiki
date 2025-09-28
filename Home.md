@@ -14,5 +14,6 @@
 
 ## PROJECT PLAN
 - [Project Plan](Project-Plan)
+- [Scope](Scope)
 
 
