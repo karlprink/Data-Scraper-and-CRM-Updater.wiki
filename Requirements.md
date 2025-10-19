@@ -1,7 +1,7 @@
 | ID | User Stories - regarding auto-fill | Priority |
 | :--- | :--- | :--- |
 | 1 | As a collaboration manager, I want to automatically populate a company's profile by submitting its Business Registry Code, so that I can save time and reduce manual data entry errors. | Must have |
-| 2 | As a collaboration manager, I want the system to overwrite existing data with the information from the Business Register, so that I can ensure my CRM records are based on the most current official data. | Must have |
+| 2 | As a collaboration manager, I want the system to overwrite existing data with the information from the available data sources, so that I can ensure my CRM records are based on the most current official data. | Must have |
 | 3 | As a collaboration manager, I want a clear button to start the autofill process from a company page, so that I can easily begin importing data. | Should have |
 | 4 | As a collaboration manager, I want the system to fill in all the information it can find, even if some details are missing from the source, so that I get as much data as possible automatically and know what I need to complete manually. | Should have |
 | 5 | As a collaboration manager, I want to be notified of a technical failure when the system can't connect to the Business Register, so that I know to try again later instead of re-entering the code. | Should have |
