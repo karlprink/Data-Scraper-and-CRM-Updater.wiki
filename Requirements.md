@@ -4,7 +4,7 @@
 | 2 | As a collaboration manager, I want the system to overwrite existing data with the information from the available data sources, so that I can ensure my CRM records are based on the most current official data. | Must have |
 | 3 | As a collaboration manager, I want a clear button to start the autofill process from a company page, so that I can easily begin importing data. | Should have |
 | 4 | As a collaboration manager, I want the system to fill in all the information it can find, even if some details are missing from the source, so that I get as much data as possible automatically and know what I need to complete manually. | Should have |
-| 5 | As a collaboration manager, I want to be notified of a technical failure when the system can't connect to the Business Register, so that I know to try again later instead of re-entering the code. | Should have |
+| 5 | As a collaboration manager, I want to be notified of a technical failure when the system can't connect to a data source, so that I know to try again later instead of re-entering the code. | Should have |
 | 6 | As a collaboration manager, I want the system to automatically suggest a category for a company based on its data, so that I can organize and filter my CRM more efficiently. | Should have |
 | 7 | As a collaboration manager, I want to be notified immediately if a Business Registry Code is invalid or can't be found, so that I can correct the code without wasting time. | Could have |
 | 8 | As a collaboration manager, I want to see a hint about the correct format of the Business Registry Code, so that I can enter it correctly on the first try. | Could have |
