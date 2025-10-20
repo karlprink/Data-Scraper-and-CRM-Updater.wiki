@@ -41,7 +41,7 @@ The goal of this iteration is to gather, refine, and document all necessary func
 
 ## Iteration 2: Implementation of Core Autofill Feature  
 **Duration:** 3 weeks  
-**Effort:** 150 person hours  
+**Effort:** 120 person hours  
 
 ### Goal  
 The main goal of this iteration is to implement and test the core end-to-end functionality for autofilling a single company's profile using its Business Registry Code.  
@@ -73,7 +73,7 @@ The main goal of this iteration is to implement and test the core end-to-end fun
 
 ## Iteration 3: Implementation of Batch Update & Review Feature  
 **Duration:** 3 weeks  
-**Effort:** 180 person hours  
+**Effort:** 200 person hours  
 
 ### Goal  
 The goal of this iteration is to implement the batch data update process, including the human-in-the-loop review interface for verifying and approving data changes.  
