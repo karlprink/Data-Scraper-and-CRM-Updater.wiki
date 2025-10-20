@@ -57,10 +57,10 @@ The main goal of this iteration is to implement and test the core end-to-end fun
 - Implement the backend web scraping logic to fetch data from the Estonian Business Register.  
 - Implement the Notion API integration to populate properties on the target Notion page.  
 - Implement validation for the submitted Business Registry Code.  
-- Develop and integrate UI feedback notifications (loading, success, error).  
+- Develop and integrate UI feedback notifications (success, error).  
 
 ### Testing  
-- Conduct unit and integration testing for the complete autofill workflow, from UI submission to successful Notion page update.  
+- Conduct manual integration testing for the complete autofill workflow, from UI submission to successful Notion page update.  
 
 ### Deliverables  
 - A functional and deployed "Autofill Single Company" feature.  
