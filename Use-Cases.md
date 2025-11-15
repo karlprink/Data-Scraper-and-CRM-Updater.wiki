@@ -4,6 +4,7 @@
 | :--- | :--- |
 | **Actor:** | Collaboration manager |
 | **Goal:** | To automatically populate a company's Notion page with the latest official data and a valid website URL. |
+| **Related user stories**: | US1 - US8|
 | **Trigger:** | Clicks "Auto-fill" link. |
 | **Preconditions:** | 1. The collaboration manager is on a company page in Notion.<br>2. The `Registrikood` (Business Register Code) field on that page is filled. |
 | **Main Success Flow:** | -> 1. Manager clicks "Auto-fill".<br><- 2. System reads the `Registrikood`.<br><- 3. System finds the company in the Business Register CSV.<br><- 4. System populates the company's Notion fields (Name, Address, `Põhitegevus`, etc.).<br><- 5. System reads the EMTAK code, looks up the broad category from its internal dictionary, and populates the `Tegevusvaldkond` field.<br><- 6. System sees the `Veebileht` field is empty and calls the Google Search API.<br><- 7. System filters search results (skipping registers like `teatmik.ee`) and populates `Veebileht` with the first valid URL.<br><- 8. The Notion page reflects the newly populated data. |
