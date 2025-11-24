@@ -12,7 +12,7 @@ Total hours contributed by each team member across all four iterations.
 
 | Team Member | Iteration 1 | Iteration 2 | Iteration 3 | Iteration 4 | **Grand Total** |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Smaragda Luchia Sarana** | 11h | 0h | 0h | 0h | **0h** |
+| **Smaragda Luchia Sarana** | 11h | 33.5h | 0h | 0h | **0h** |
 | **Karl Prink** | 10h | 0h | 0h | 0h | **0h** |
 | **Armin Liiv** | 7h | 0h | 0h | 0h | **0h** |
 | **Tuudur Jürgen Utt** | 11h | 0h | 0h | 0h | **0h** |
@@ -53,14 +53,14 @@ Total hours contributed by each team member across all four iterations.
 | | Frontend/Link trigger implementation | 4 |
 | | Researching different possibilities for hosting our serverless function | 4 |
 | | Integrated our codebase to vercel | 8 |
-| | Manual E2E testing | 4 |
-
+| | Wrote E2E test cases and instructions to manually test the integration | 2 |
+| | Conducted anual E2E testing | 4 |
+| | Wrote notes for iteration 2 | 1.5 |
+| | Introduced new format for release notes (CHANGELOG.md) | 1 |
 | **Karl Prink** | Notion API integration (Write to DB) | 10 |
 | | Handling API errors & edge cases | 5 |
 | | Building `find_company_by_regcode` function | 4 |
-
 | **Armin Liiv** | Writing release notes | 2 |
-
 | **Tuudur Jürgen Utt** | Fixing use cases | 3 |
 | **TOTAL** | | **xh** |
 
