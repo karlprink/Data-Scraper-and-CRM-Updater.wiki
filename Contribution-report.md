@@ -54,7 +54,7 @@ Total hours contributed by each team member across all four iterations.
 | | Researching different possibilities for hosting our serverless function | 4 |
 | | Integrated our codebase to vercel | 8 |
 | | Wrote E2E test cases and instructions to manually test the integration | 2 |
-| | Conducted anual E2E testing | 4 |
+| | Conducted manual E2E testing | 4 |
 | | Wrote notes for iteration 2 | 1.5 |
 | | Introduced new format for release notes (CHANGELOG.md) | 1 |
 | **Karl Prink** | Notion API integration (Write to DB) | 10 |
@@ -71,8 +71,18 @@ Total hours contributed by each team member across all four iterations.
 
 | Team Member | Task / Activity | Hours |
 | :--- | :--- | :---: |
-| **[Member 1 Name]** | Implementing Gemini API Wrapper | 10 |
-| | Prompt Engineering for Staff JSON extraction | 8 |
-| **[Member 2 Name]** | Integrating Google Custom Search API | 6 |
+| **Smaragda Luchia Sarana** | Created issues regarding what needs to be iterated | 4 |
+| | Meeting with client | 3 |
+| | Rewrote use cases 2-6 | 5 |
+| | Researched Gemini API integration | 3 |
+| | Introduced Gemini API to the codebase | 6 |
+| | Prompt Engineering for Staff JSON extraction | 6 |
+| | Created seperate contacts database in notion | 3 |
+| | Implementing Staff Sync functionality | 20 |
+| | Wrote release notes | 1.5 |
+| **Karl Prink** | Integrating Google Custom Search API | 6 |
+| | Meeting with client | 3 |
 | | Implementing EMTAK dictionary mapping | 5 |
-| **[Member 3 Name]** | Implementing Staff Sync
+| **Armin Liiv** | Refactored the autodill feedback logic | 4 |
+| | Integrating Google Custom Search API | 6 |
+| **Tuudur Jürgen Utt** | Meeting with client | 3 |
