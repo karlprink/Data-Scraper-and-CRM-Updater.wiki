@@ -49,15 +49,20 @@ Total hours contributed by each team member across all four iterations.
 
 | Team Member | Task / Activity | Hours |
 | :--- | :--- | :---: |
-| **[Member 1 Name]** | Implementing CSV parser logic | 8 |
-| | Building `find_company_by_regcode` function | 4 |
-| **[Member 2 Name]** | Notion API integration (Write to DB) | 10 |
-| | Handling API errors & edge cases | 5 |
-| **[Member 3 Name]** | Vercel Serverless Function setup | 6 |
+| **Smaragda Luchia Sarana** | refactored autofill | 9 |
 | | Frontend/Link trigger implementation | 4 |
-| **[Member 4 Name]** | Unit testing CSV logic | 5 |
-| | Manual testing & bug fixing | 5 |
-| **TOTAL** | | **47h** |
+| | Researching different possibilities for hosting our serverless function | 4 |
+| | Integrated our codebase to vercel | 8 |
+| | Manual E2E testing | 4 |
+
+| **Karl Prink** | Notion API integration (Write to DB) | 10 |
+| | Handling API errors & edge cases | 5 |
+| | Building `find_company_by_regcode` function | 4 |
+
+| **Armin Liiv** | Writing release notes | 2 |
+
+| **Tuudur Jürgen Utt** | Fixing use cases | 3 |
+| **TOTAL** | | **xh** |
 
 ---
 
