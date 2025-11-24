@@ -14,9 +14,9 @@ Total hours contributed by each team member across all four iterations.
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Smaragda Luchia Sarana** | 11h | 0h | 0h | 0h | **0h** |
 | **Karl Prink** | 10h | 0h | 0h | 0h | **0h** |
-| **Armin Liiv** | 8h | 0h | 0h | 0h | **0h** |
+| **Armin Liiv** | 7h | 0h | 0h | 0h | **0h** |
 | **Tuudur Jürgen Utt** | 11h | 0h | 0h | 0h | **0h** |
-| **TOTAL** | **0h** | **0h** | **0h** | **0h** | **0h** |
+| **TOTAL** | **39h** | **0h** | **0h** | **0h** | **0h** |
 
 ---
 
