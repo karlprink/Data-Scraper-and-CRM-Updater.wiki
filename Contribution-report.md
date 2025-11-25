@@ -34,7 +34,6 @@ Total hours contributed by each team member across all four iterations.
 | | Setting up Issue Tracker | 2 |
 | | Researching Notion API & limitations | 2 |
 | | Notion api initial integration | 6 |
-
 | **Armin Liiv** | Creating initial Project Plan | 3 |
 | | Researching Business Register CSV format | 2 |
 | | Defining Non-Functional Requirements | 2 |
