@@ -33,6 +33,8 @@ Total hours contributed by each team member across all four iterations.
 | | Setup GitHub repository & project structure  | 3 |
 | | Setting up Issue Tracker | 2 |
 | | Researching Notion API & limitations | 2 |
+| | Notion api initial integration | 6 |
+
 | **Armin Liiv** | Creating initial Project Plan | 3 |
 | | Researching Business Register CSV format | 2 |
 | | Defining Non-Functional Requirements | 2 |
@@ -57,9 +59,12 @@ Total hours contributed by each team member across all four iterations.
 | | Conducted manual E2E testing | 4 |
 | | Wrote notes for iteration 2 | 1.5 |
 | | Introduced new format for release notes (CHANGELOG.md) | 1 |
-| **Karl Prink** | Notion API integration (Write to DB) | 10 |
+| **Karl Prink** | Develop Notion Page Update Logic | 13,5 |
 | | Handling API errors & edge cases | 5 |
 | | Building `find_company_by_regcode` function | 4 |
+| | CI integration | 4 |
+| | Collaboration Infrastructure | 2 |
+| | Develop Automatic Company Categorization | 8 |
 | **Armin Liiv** | Writing release notes | 2 |
 | **Tuudur Jürgen Utt** | Fixing use cases | 3 |
 | **TOTAL** | | **xh** |
@@ -80,9 +85,11 @@ Total hours contributed by each team member across all four iterations.
 | | Created seperate contacts database in notion | 3 |
 | | Implementing Staff Sync functionality | 20 |
 | | Wrote release notes | 1.5 |
-| **Karl Prink** | Integrating Google Custom Search API | 6 |
+| **Karl Prink** | Broader categorization for "Tegevusvaldkond" field | 7 |
 | | Meeting with client | 3 |
 | | Implementing EMTAK dictionary mapping | 5 |
-| **Armin Liiv** | Refactored the autodill feedback logic | 4 |
+| | Notion API integration (Write to DB) | 10 |
+| | Research for faster alternatives than Vercel | 3 |
+| **Armin Liiv** | Refactored the autofill feedback logic | 4 |
 | | Integrating Google Custom Search API | 6 |
 | **Tuudur Jürgen Utt** | Meeting with client | 3 |
