@@ -64,6 +64,7 @@ Total hours contributed by each team member across all four iterations.
 | | CI integration | 4 |
 | | Collaboration Infrastructure | 2 |
 | | Develop Automatic Company Categorization | 8 |
+| | Read data from json file | 6 |
 | **Armin Liiv** | Writing release notes | 2 |
 | **Tuudur Jürgen Utt** | Fixing use cases | 3 |
 | **TOTAL** | | **xh** |
@@ -89,7 +90,8 @@ Total hours contributed by each team member across all four iterations.
 | | Implementing EMTAK dictionary mapping | 5 |
 | | Notion API integration (Write to DB) | 10 |
 | | Research for faster alternatives than Vercel | 5 |
-| | Bugs and fixes | 10 |
+| | Bugs and fixes | 7 |
+| | Reformat | 3 |
 | **Armin Liiv** | Refactored the autofill feedback logic | 4 |
 | | Integrating Google Custom Search API | 6 |
 | **Tuudur Jürgen Utt** | Meeting with client | 3 |
