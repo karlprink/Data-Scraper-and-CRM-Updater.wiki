@@ -12,11 +12,11 @@ Total hours contributed by each team member across all four iterations.
 
 | Team Member | Iteration 1 | Iteration 2 | Iteration 3 | Iteration 4 | **Grand Total** |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Smaragda Luchia Sarana** | 11h | 33.5h | 51.5h | 0h | **0h** |
-| **Karl Prink** | 16h | 42.5h | 40h | 0h | **0h** |
-| **Armin Liiv** | 7h | 22h | 27.5h | 0h | **0h** |
-| **Tuudur Jürgen Utt** | 11h | 0h | 0h | 0h | **0h** |
-| **TOTAL** | **39h** | **0h** | **0h** | **0h** | **0h** |
+| **Smaragda Luchia Sarana** | 17h | 41.5h | 51.5h | 0h | **0h** |
+| **Karl Prink** | 22h | 50.5h | 40h | 0h | **0h** |
+| **Armin Liiv** | 13h | 30h | 27.5h | 0h | **0h** |
+| **Tuudur Jürgen Utt** | 17h | 21h | 57h | 0h | **0h** |
+| **TOTAL** | **63h** | **143h** | **176h** | **0h** | **0h** |
 
 ---
 
@@ -29,19 +29,23 @@ Total hours contributed by each team member across all four iterations.
 | | Documenting User Stories | 3 |
 | | Creating initial project scope | 3 |
 | | Researching Notion API & limitations | 2 |
+| | Team meetings & Discussion | 6 |
 | **Karl Prink** | Interview with the client, requirements gathering  | 3 |
 | | Setup GitHub repository & project structure  | 3 |
 | | Setting up Issue Tracker | 2 |
 | | Researching Notion API & limitations | 2 |
 | | Notion api initial integration | 6 |
+| | Team meetings & Discussion | 6 |
 | **Armin Liiv** | Creating initial Project Plan | 3 |
 | | Researching Business Register CSV format | 2 |
 | | Defining Non-Functional Requirements | 2 |
+| | Team meetings & Discussion | 6 |
 | **Tuudur Jürgen Utt** | Interview with the client, requirements gathering  | 3 |
 | | Defining Non-Functional Requirements | 2 |
 | | Researching Business Register CSV format | 2 |
 | | Creating use cases | 4 |
-| **TOTAL** | | **39h** |
+| | Team meetings & Discussion | 6 |
+| **TOTAL** | | **63h** |
 
 ---
 
@@ -58,6 +62,7 @@ Total hours contributed by each team member across all four iterations.
 | | Conducted manual E2E testing | 4 |
 | | Wrote notes for iteration 2 | 1.5 |
 | | Introduced new format for release notes (CHANGELOG.md) | 1 |
+| | Team meetings & Discussion | 8 |
 | **Karl Prink** | Develop Notion Page Update Logic | 13,5 |
 | | Handling API errors & edge cases | 5 |
 | | Building `find_company_by_regcode` function | 4 |
@@ -65,9 +70,13 @@ Total hours contributed by each team member across all four iterations.
 | | Collaboration Infrastructure | 2 |
 | | Develop Automatic Company Categorization | 8 |
 | | Read data from json file | 6 |
+| | Team meetings & Discussion | 8 |
 | **Armin Liiv** | Writing release notes | 2 |
+| | Team meetings & Discussion | 8 |
 | **Tuudur Jürgen Utt** | Fixing use cases | 3 |
-| **TOTAL** | | **xh** |
+| | Researching Testing frameworks | 10 |
+| | Team meetings & Discussion | 8 |
+| **TOTAL** | | **143h** |
 
 ---
 
@@ -95,3 +104,10 @@ Total hours contributed by each team member across all four iterations.
 | **Armin Liiv** | Refactored the autofill feedback logic | 4 |
 | | Integrating Google Custom Search API | 6 |
 | **Tuudur Jürgen Utt** | Meeting with client | 3 |
+| | Install and configure a testing framework | 3 |
+| | Set up mocks for third-party services (Notion, Gemini, Google Search) | 15h |
+| | Configure GitHub actions to run all relevant test suites on every push to main | 2h |
+| | Write E2E tests for Use Cases related to '/api/autofill' | 20h |
+| | Refactor client classes | 5h |
+| | Rewite E2E tests for Use Cases related to '/api/autofill' based on changed use cases | 9h |
+| **TOTAL** | | **176h** |
