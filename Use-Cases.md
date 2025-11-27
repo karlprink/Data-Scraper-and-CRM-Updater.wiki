@@ -84,16 +84,5 @@
 
 ---
 
-### Use Case 6: Manage System Configuration via Notion
 
-| | |
-| :--- | :--- |
-| **Actor:** | **Collaboration Manager** |
-| **Goal:** | To update system API keys (Gemini, Google) instantly via a visual dashboard in Notion, without needing developer access or re-deployments. |
-| **Related user stories:** | US18 |
-| **Trigger:** | Manager edits a row in the "App Configuration" Notion database. |
-| **Preconditions:** | 1. A dedicated "App Configuration" database exists in Notion.<br>2. The Vercel project is configured with the "Bootstrap" environment variables (`NOTION_SECRET`, `CONFIG_DATABASE_ID`). |
-| **Main Flow:** | -> 1. **Collaboration Manager** navigates to the "Settings / Configuration" page in Notion.<br>-> 2. **Manager** opens the card for the key they want to update (e.g., "Gemini API Key").<br>-> 3. **Manager** pastes the new secret into the "Value" property field.<br>-> 4. **Manager** triggers a functional workflow (e.g., clicks "Update Staff").<br><- 5. **System** uses the bootstrap `NOTION_SECRET` to connect to Notion.<br><- 6. **System** queries the "App Configuration" database.<br><- 7. **System** dynamically retrieves the new `GEMINI_API_KEY` value provided by the manager.<br><- 8. **System** initializes the AI client with this new key and executes the task.<br><- 9. **System** completes the task successfully. |
-| **Postcondition:** | The system successfully executes using the new credentials immediately after the user updates them. |
-| **Alternate Scenarios:** | **6a. Configuration Key Missing**<br> -> 1. Manager accidentally deletes the `GEMINI_API_KEY` row or leaves the "Value" empty.<br> -> 2. Manager triggers "Update Staff".<br> <- 3. System queries the config database but cannot find the required key.<br> <- 4. System halts execution.<br> <- 5. System returns a descriptive error: "Configuration Error: 'GEMINI_API_KEY' not found in App Configuration." |
 
