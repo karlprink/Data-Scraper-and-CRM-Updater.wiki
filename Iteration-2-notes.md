@@ -7,8 +7,9 @@ We conducted manual integration testing to verify the complete end-to-end functi
 Link to test cases: https://docs.google.com/document/d/1mukYYJN0HJdIy00bT0IXWm8eI4oGqVFtoUAIVfNfvCs/edit?usp=sharing
 
 Proof of happy path working:
+Link to video: https://drive.google.com/file/d/1KkaeVCpeP_6Ay0RnxPreVakbCXM3OI4I/view?usp=sharing
 
-![A6DCA763-2C02-45F8-9254-9A7E3F21A700_1_102_o](https://github.com/user-attachments/assets/b6e376a3-3c8d-487a-b4e6-51ce0f3577e8)
+Proof that was filmed on 20th October:
 
 
-
+![IMG_0379](https://github.com/user-attachments/assets/5312f3d3-5caa-4bf6-8503-dd37fc2e64f1)
