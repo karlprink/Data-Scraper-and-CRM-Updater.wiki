@@ -18,5 +18,5 @@
 
 ## PEER REVIEW
 - [A33 Peer Review](A33-Peer-Review)
-
+- [Our project review and response](A24-Peer-Review)
 
