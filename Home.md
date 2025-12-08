@@ -17,6 +17,6 @@
 - [Scope](Scope)
 
 ## PEER REVIEW
-- [A33 Peer Review](A33-Peer-Review)
-- [Our project review and response](A24-Peer-Review)
+- [A33 Peer Review By A24](A33-Peer-Review)
+- [A24 (This project) Peer Review By A29](A24-Peer-Review)
 
