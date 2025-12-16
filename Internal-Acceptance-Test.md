@@ -22,9 +22,9 @@ The auto-fill functionality was re-run on a previously populated company page. T
 
 ## UC-4 Test Result
 
+The Update Staff functionality was tested on a company page that already contained linked contacts from a previous run. The system fetched the latest staff list from the Gemini API, retrieved the existing linked contacts via the Notion API, and processed the new results without creating duplicates. Existing contacts were correctly updated when matching by name or email, and new staff members were added as new contact pages and linked to the company. No duplicate contact pages were created, and previously linked contacts not present in the new staff list remained unchanged as expected. No issues were observed.
 
-
-### Status: 
+### Status: Pass
 
 ## UC-5 Test Result
 
@@ -32,4 +32,8 @@ The Business Register data refresh logic was tested by triggering the auto-fill 
 
 ### Status: Pass
 
+## UC-6 Test Result
 
+System configuration management was tested using environment variables in Vercel. API keys for external services (Gemini, Google) are stored and managed centrally in the Vercel environment rather than in Notion. This setup allows keys to be updated or rotated quickly without modifying application code or database content. Changes made in Vercel were applied immediately and were correctly used in subsequent auto-fill and staff update operations. The configuration approach proved reliable and convenient, and all functionality worked as expected.
+
+### Status: Pass
