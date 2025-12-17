@@ -110,4 +110,4 @@ I also carried out manual acceptance testing by executing all defined use cases 
 * Wrote wiki and did some documentation
 
 ### Commits
-![Commits](/docs/commits.png)
+<img width="1128" height="1031" alt="Kuvatõmmis 2025-12-17 084322" src="https://github.com/user-attachments/assets/5153945b-09c2-4410-af0c-e5c45cb3e448" />
