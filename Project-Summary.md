@@ -76,6 +76,7 @@ My main role in this team ended up being QA. I wrote most of the automated tests
 
 I am a hypercritical person though - the project went well in most aspects and I sincerely hope everyone else involved largely shares that sentiment.
 
+
 ### Armin Liiv
 
 My personal contribution to the project covered several different phases, including requirements work, feature development, user experience improvements, and manual testing.
@@ -87,6 +88,7 @@ During development, I worked on extending the auto-fill functionality by integra
 I also implemented a user experience improvement that removed the previously used pop-up browser windows for auto-fill feedback. Successful operations now complete silently, while errors are displayed directly on the Notion page, resulting in a more seamless workflow for collaboration managers.
 
 I also carried out manual acceptance testing by executing all defined use cases manually, documenting pass/fail results in the project wiki, and fixing distinct issues identified during this process.
+
 
 ### Karl Prink
 
@@ -106,3 +108,6 @@ I also carried out manual acceptance testing by executing all defined use cases 
 
 ### Documentation
 * Wrote wiki and did some documentation
+
+### Commits
+![Commits](/docs/Commits.png)
