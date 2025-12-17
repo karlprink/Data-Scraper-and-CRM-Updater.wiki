@@ -63,8 +63,11 @@ The team has agreed to remain available to the client for minor maintenance and 
 * Changing minor configuration variables.
 * Addressing other simple tasks that do not require more than one hour per session.
 
+## 5. Client's input on how the project will be used
 
-## 5. Individual remarks
+"Our plan regarding this is simple—we will start using it internally within the team on a daily basis. When adding new companies to our CRM or reaching out to businesses to foster collaboration between the university and the industry, this will be a highly useful and time-saving tool, as we will no longer need to manually search for and enter all this data. Since our company database is one of our core tools, this is an excellent addition to it."
+
+## 6. Individual remarks
 
 ### Tuudur Jürgen Utt
 
