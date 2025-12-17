@@ -64,7 +64,7 @@ The team has agreed to remain available to the client for minor maintenance and 
 * Addressing other simple tasks that do not require more than one hour per session.
 
 
-#Individual remarks
+## 5. Individual remarks
 
 ### Tuudur Jürgen Utt
 
