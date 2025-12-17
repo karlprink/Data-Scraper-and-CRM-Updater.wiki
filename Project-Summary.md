@@ -75,3 +75,15 @@ My main role in this team ended up being QA. I wrote most of the automated tests
 - Especially when working with new people, workflows and approach should really be established and agreed upon at the beginning of a project. People who are available at different times, are unclear on what they need to be doing, prioritize different things and work at drastically different paces (some are prototyping, while others try for more maintainable results) can make for a quite dysfunctional work environment.
 
 I am a hypercritical person though - the project went well in most aspects and I sincerely hope everyone else involved largely shares that sentiment.
+
+### Armin Liiv
+
+My personal contribution to the project covered several different phases, including requirements work, feature development, user experience improvements, and manual testing.
+
+At an early stage of the project, I contributed by defining and documenting a set of Non-Functional Requirements. These requirements were compiled into a dedicated wiki entry and helped clarify the overall expectations and constraints of the system from the beginning.
+
+During development, I worked on extending the auto-fill functionality by integrating the Google Custom Search JSON API into the Vercel backend to populate missing company website URLs in the Notion CRM. Although the solution technically worked, it was only partially reliable in practice, as many companies lack an official website or cannot be identified due to naming differences or limited search visibility. These limitations were identified and documented during implementation.
+
+I also implemented a user experience improvement that removed the previously used pop-up browser windows for auto-fill feedback. Successful operations now complete silently, while errors are displayed directly on the Notion page, resulting in a more seamless workflow for collaboration managers.
+
+I also carried out manual acceptance testing by executing all defined use cases manually, documenting pass/fail results in the project wiki, and fixing distinct issues identified during this process.
