@@ -87,3 +87,22 @@ During development, I worked on extending the auto-fill functionality by integra
 I also implemented a user experience improvement that removed the previously used pop-up browser windows for auto-fill feedback. Successful operations now complete silently, while errors are displayed directly on the Notion page, resulting in a more seamless workflow for collaboration managers.
 
 I also carried out manual acceptance testing by executing all defined use cases manually, documenting pass/fail results in the project wiki, and fixing distinct issues identified during this process.
+
+### Karl Prink
+
+### Requirements & Project Management
+* Participated in client meetings to gather requirements and define the scope of the application.
+* Assisted with general project management to ensure team alignment and task tracking.
+
+### Design & Coding
+* **Core Functionality:** Developed the main application logic and data flow.
+* **API Integration:** Successfully integrated the Notion API to handle data synchronization.
+* **Data Processing:** Implemented the data reading and conversion logic for *e-äriregister’s* JSON data files.
+* **Database Architecture (Challenge):** Attempted to convert the data storage from JSON to a relational database. However, this implementation was evaluated and ultimately discarded due to the storage limitations of Vercel’s free hosting tier.
+
+### Testing
+* Wrote the first set of unit tests.
+* Performed continuous iterative testing during the development of the main functionality to ensure stability.
+
+### Documentation
+* Wrote wiki and did some documentation
