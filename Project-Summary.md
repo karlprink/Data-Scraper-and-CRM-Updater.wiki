@@ -89,6 +89,14 @@ I also implemented a user experience improvement that removed the previously use
 
 I also carried out manual acceptance testing by executing all defined use cases manually, documenting pass/fail results in the project wiki, and fixing distinct issues identified during this process.
 
+### Smaragda Luchia Sarana
+
+My contribution to the project covered several different roles, ranging from requirements gathering to development and project management. In the first iteration, I focused on defining the project scope and writing down the functional requirements. During the second iteration, I took  on the technical side by implementing the autofill functionality and setting up the connection between Vercel and the Notion API.
+
+By the third iteration, I stepped into the role of Project Manager to help organize our workflow. I managed the issue tracker, redefined use cases, maintained documentation, and handled communication with the client. I also developed the majority of the "update-staff" feature during this time. In the final phase, I continued managing the project while implementing specific fixes based on feedback from both the client and our supervisors. It was my duty to also write set up documentation for our project.
+
+Reflecting on the teamwork, the project was a valuable learning experience. We delivered a working product, but we faced some challenges with distributing the workload evenly. I believe that defining specific roles and responsibilities earlier in the process would have helped the team operate more smoothly and efficiently.
+
 
 ### Karl Prink
 
@@ -111,3 +119,5 @@ I also carried out manual acceptance testing by executing all defined use cases 
 
 ### Commits
 <img width="1128" height="1031" alt="Kuvatõmmis 2025-12-17 084322" src="https://github.com/user-attachments/assets/5153945b-09c2-4410-af0c-e5c45cb3e448" />
+
+
