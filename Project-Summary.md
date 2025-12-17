@@ -62,3 +62,16 @@ The team has agreed to remain available to the client for minor maintenance and 
 
 * Changing minor configuration variables.
 * Addressing other simple tasks that do not require more than one hour per session.
+
+
+#Individual remarks
+
+### Tuudur Jürgen Utt
+
+My main role in this team ended up being QA. I wrote most of the automated tests for this project, conducted usability testing and set up a good portion of the CI pipeline. I also did significant work on requirements engineering. A more detailed account can be found under the contribution report section of the wiki. My main takeaways from this project are as follows:
+
+- I should have been more proactive. Especially in the early parts on this project, when the team was disorganized, I should have stepped up to take charge of the chaos rather than wait for someone else to do so.
+- Good documentation in really important. My main complaint is that it was really difficult to figure out what the development side was up to and what/why changes had been made. This forced me to play catch-up for the majority of the last three months. I am sure that my own lack of proper documenting has caused similar issue for others.
+- Especially when working with new people, workflows and approach should really be established and agreed upon at the beginning of a project. People who are available at different times, are unclear on what they need to be doing, prioritize different things and work at drastically different paces (some are prototyping, while others try for more maintainable results) can make for a quite dysfunctional work environment.
+
+I am a hypercritical person though - the project went well in most aspects and I sincerely hope everyone else involved largely shares that sentiment.
