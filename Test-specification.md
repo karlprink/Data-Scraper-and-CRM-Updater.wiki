@@ -1,3 +1,111 @@
+## Usability Testing
+
+To confirm that the system fulfills our usability requirements, we monitored 5 users using the application without external support on 18.12.2025. Here you can find screen recordings of these tests, with minimal relevant backgrounds of test subjects and notes on their performance. All tests were conducted in person, on the same machine, and supervised by Tuudur Utt. Subjects were given the following set of tasks to perform:
+
+**Task 1:**
+
+Add an entry for a new company into the notion database.
+You should be able to automatically add data about this company to the entry based on the information below, without needing to use external resources such as google.
+
+Name of the company: AS Postimees Grupp
+Registry code: 10184643
+
+Some (but not all) fields may be empty after successfully completing this task. This is fine.
+
+**Task 2:**
+
+Populate staff contacts in the freshly created entry (this field was previously left empty).
+Again, you should not need to use external resources for this.
+It is fine if some of the fields fail to be filled automatically.
+
+**Task 3:**
+
+Open the entry of OÜ Ideelabor and update all of the details of this company.
+You should update both general information and contact details for this task.
+It is fine if most of the information didn't actually change after updating.
+
+DISCLAIMER: As most subjects were unfamiliar with notion, and managing business information was an unfamiliar task in general, subjects were given a period to ask clarification on the described tasks from the test supervisor. This is justified as we expect actual end users to be proficient in these aspects of the tasks (and our project has little to no control over base notion). Answers given strictly didn't include any information on how to utilize any of the features added by us. On a couple of occasions the subjects did still get stuck navigating notion and needed to be helped out by the supervisor. This will be noted when applicable.
+
+### Subject 1: Marta (failure)
+
+https://github.com/karlprink/Data-Scraper-and-CRM-Updater/raw/refs/heads/main/docs/usability_testing_results/Marta.mp4
+
+Subject was completely unfamiliar with notion and got visibly frustrated using the system very quickly. During testing, she continually attempted to ask for help from the supervisor, but most of her questions could not be answered without compromising the tests. These questions are the cause for most pauses seen in the recording.
+
+Notable events:
+
+0:55 Subject chooses to fill in the company name before auto filling. This is not necessary.  
+1:11 Subject was visibly taken aback by a new tab opening up after clicking on "Auto fill". This will unfortunately be a common theme.  
+1:33 Subject attempts to find a button to save the filled data. This as a notion usage issue, which eventually the subject voiced and was helped with by 2:10.  
+2:14 From here on out, subject tries unsuccessfully to find a way to populate staff contacts.  
+4:01 Test was cut short due to subjects ever-increasing frustration and her attempt to contact notion's support team upon the supervisor's refusal to help them figure out task 2.  
+
+### Subject 2: Kelli (success)
+
+https://github.com/karlprink/Data-Scraper-and-CRM-Updater/raw/refs/heads/main/docs/usability_testing_results/Kelli.mp4
+
+Subject had not personally used notion before, but claims to have seen others do so and to have used analogous programs herself.
+
+Notable events:
+
+0:28 Subject fills in the company name before auto filling. This is not necessary.  
+1:04 Subject forgoes filling in the registry code and clicks "Auto fill". She is startled by the new tab opening, but sees the error message and seems to find it useful, as she swiftly fixes the problem.  
+1:50 Subject confused by the phrase "populating a field". This is explained to her by ~2:05.  
+2:16 Subject tries to access "Kontaktid" field before noticing the Update-Staff option right below.  
+2:24 This time, the subject is less surprised by a new tab opening.  
+2:40 Subject thinks that something wrong with the task due to the contacts field showing multiple "No access" entries. This is due to the supervisor not being granted proper access to the testing environment and the subject has to be reassured. Similar events happen in other tests, but will not be noted moving forward.  
+3:46 Subject asks if the page froze. No answer given. Consider adding a status indicator.  
+4:16 The system fails to find staff information due to a missing website link. This was not expected and is a flaw with the test setup.  
+4:23 Subject expresses confusion as to how to fix the situation, possibly because they were instructed not to use external resources (such as google) to look up information (in this case, the company website). The situation was explained to the subject and the test considered a success despite the end, due to the subject acting as expected. This issue with task 3 is fixed in other tests.  
+
+### Subject 3: Kata (success?)
+
+https://github.com/karlprink/Data-Scraper-and-CRM-Updater/raw/refs/heads/main/docs/usability_testing_results/Kata.mp4
+
+Subject has used notion before in a limited capacity and it has been some time since last use. More importantly, she takes full advantage of the opportunity to ask the supervisor questions about the tasks before the tests start. This subject probably better represents intended users than previous ones.
+
+Notable events:
+
+0:29 Subject fills in the company name before auto filling. This is not necessary.  
+1:17 Subject is surprised by the opening of a new tab, asks if something went wrong. Question refused.  
+1:41 Subject attempts to access "Kontaktisikud" field to look for a way to solve task 2.  
+1:52 Subject attempts to access "Kontaktid" field to look for a way to solve task 2.  
+2:07 Subject finds "Update-staff" button, but proceeds to missclick twice, fortunately persisting and eventually succeeding.  
+3:40 Subject starts to look concerned by the empty, static page. A loading status indicator is recommended.  
+4:08 The system fails to find any contact pages on the website. This could be considered a system failure because the company homepage as a clear link to a page called "Meist" (About us).  
+4:26 Subject fails to read the error message and opts to retry pressing "Update-staff". The situation is explained to the client and test tentatively ruled a success despite the unclear error communication in the end.
+
+### Subject 4: Arthur (success)
+
+https://github.com/karlprink/Data-Scraper-and-CRM-Updater/raw/refs/heads/main/docs/usability_testing_results/Arthur.mp4
+
+Subject has no previous experience using notion, but asks excruciatingly detailed questions about it before the tests start. This subject is also slightly more proficient using computers than the previous ones, which might explain the better performance.
+
+Notable events:
+
+0:55 Subject struggles to find the auto fill button, gets briefly confused by a ProtonPass icon in one of the fields. No idea why proton thinks to suggest itself there, but this is irrelevant to the issue at hand.  
+1:01 Subject finds auto-fill button, mutters an expletive when a new tab opens.  
+1:20 Subject attempts to access both "Kontaktisikud" and "Kontaktid" before finding "Update-staff".  
+2:45 Subject gets visibly frustrated, but seems oddly sure that he is doing the right thing.  
+3:24 Subject get an error message and closes the tab. Test considered successful.  
+
+### Subject 5: Kirke (success)
+
+https://github.com/karlprink/Data-Scraper-and-CRM-Updater/raw/refs/heads/main/docs/usability_testing_results/Kirke.mp4
+
+Subject has no previous experience using notion. She is surprisingly slow considering her general computer usage - this is attributed to extreme exhaustion. She asks a fair number of questions about notion before testing begins, but generally stays quiet throughout the process. This attempt is riddled with failures to use notion, which will not be documented in detail.
+
+Notable events:
+
+1:09 Subject uniquely misses the "Auto fill" button.  
+1:55 Subject attempts to accesses "Kontaktisikud" and later "Kontaktid". Seeing how prevalent this is, we may consider a layout change.  
+2:53 Subject missclicks "Update-staff", but fortunately tries again. It's weird that this has happened twice.  
+4:30 Subject gets the error from task 3, reads it and asks the supervisor for help. Test is concluded and considered a success.
+
+### Conclusion
+
+If we disregard mistakes made in the test setup and the subjects' unfamiliarity with notion, a few common issues remain. Mainly, subjects were confused when new tabs opened, worried about the new tabs being frozen, had trouble finding the "Staff-updates" button and occasionally ignored error messages. That being said, our usability requirements can be considered filled, as all but one subjects succeeded in completing the tasks without needing (relevant) outside help.
+
 ## E2E Testing
 
 For all tests under this suite, we have mocked the following components: notion_client, google_client, company_website_client and mock_ariregister_client. 
