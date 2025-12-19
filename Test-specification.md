@@ -104,7 +104,7 @@ Notable events:
 
 ### Conclusion
 
-If we disregard mistakes made in the test setup and the subjects' unfamiliarity with notion, a few common issues remain. Mainly, subjects were confused when new tabs opened, worried about the new tabs being frozen, had trouble finding the "Staff-updates" button and occasionally ignored error messages. That being said, our usability requirements can be considered filled, as all but one subjects succeeded in completing the tasks without needing (relevant) outside help.
+If we disregard mistakes made in the test setup and the subjects' unfamiliarity with notion, a few common issues remain. Mainly, subjects were confused when new tabs opened, worried about the new tabs being frozen, had trouble finding the "Staff-updates" button and occasionally ignored error messages. That being said, our usability requirements can be considered filled, as all but one subjects succeeded in completing the tasks in 15 minutes or less, without needing (relevant) outside help.
 
 ## E2E Testing
 
