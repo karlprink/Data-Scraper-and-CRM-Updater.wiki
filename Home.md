@@ -1,20 +1,14 @@
 # Welcome to the Data-Scraper-and-CRM-Updater wiki!
 
-## PROJECT VISION
-- [Project Vision](Project-Vision)
-
-## FUNCTIONAL REQUIREMENTS - HIGH LEVEL - USER STORIES
-- [User Stories](Requirements)
-
-## NON-FUNCTIONAL REQUIREMENTS
-- [Non-Functional Requirements](Non-Functional-Requirements)
-
-## USE CASES
-- [Use Cases](Use-Cases)
-
 ## PROJECT PLAN
 - [Project Plan](Project-Plan)
 - [Scope](Scope)
+- [Project Vision](Project-Vision)
+
+## Requirements and Use Cases
+- [User Stories](Requirements)
+- [Non-Functional Requirements](Non-Functional-Requirements)
+- [Use Cases](Use-Cases)
 
 ## PEER REVIEW
 - [A33 Peer Review By A24](A33-Peer-Review)
